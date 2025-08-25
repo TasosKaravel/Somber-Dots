@@ -1,0 +1,7 @@
+2025/08/24-20:06:43.160 975 Reusing MANIFEST /home/tasos/.config/opera/Default/IndexedDB/chrome-extension_igpdmclhhlcpoindmhkhillbfhdgoegm_0.indexeddb.leveldb/MANIFEST-000001
+2025/08/24-20:06:43.160 975 Recovering log #4
+2025/08/24-20:06:43.162 975 Reusing old log /home/tasos/.config/opera/Default/IndexedDB/chrome-extension_igpdmclhhlcpoindmhkhillbfhdgoegm_0.indexeddb.leveldb/000004.log 
+2025/08/24-20:06:43.221 999 Level-0 table #8: started
+2025/08/24-20:06:43.224 999 Level-0 table #8: 9331 bytes OK
+2025/08/24-20:06:43.226 999 Delete type=0 #4
+2025/08/24-20:06:43.227 975 Manual compaction at level-0 from '\x00\x05\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at (end)

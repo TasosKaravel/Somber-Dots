@@ -1,0 +1,114 @@
+{
+    "appLauncher": {
+        "enableClipboardHistory": true,
+        "pinnedExecs": [
+        ],
+        "position": "center"
+    },
+    "audio": {
+        "cavaFrameRate": 60,
+        "showMiniplayerAlbumArt": false,
+        "showMiniplayerCava": false,
+        "visualizerType": "linear",
+        "volumeStep": 5
+    },
+    "bar": {
+        "alwaysShowBatteryPercentage": true,
+        "backgroundOpacity": 1,
+        "monitors": [
+        ],
+        "position": "top",
+        "showActiveWindowIcon": true,
+        "widgets": {
+            "center": [
+                "Workspace"
+            ],
+            "left": [
+                "SystemMonitor",
+                "ActiveWindow",
+                "MediaMini"
+            ],
+            "right": [
+                "ScreenRecorderIndicator",
+                "Tray",
+                "NotificationHistory",
+                "WiFi",
+                "Bluetooth",
+                "Volume",
+                "Brightness",
+                "Clock",
+                "Battery",
+                "SidePanelToggle"
+            ]
+        }
+    },
+    "brightness": {
+        "brightnessStep": 5
+    },
+    "colorSchemes": {
+        "darkMode": true,
+        "predefinedScheme": "/home/tasos/.config/quickshell/Assets/ColorScheme/Noctalia (default).json",
+        "themeApps": true,
+        "useWallpaperColors": false
+    },
+    "dock": {
+        "autoHide": false,
+        "exclusive": false,
+        "monitors": [
+        ]
+    },
+    "general": {
+        "avatarImage": "/home/tasos/.face",
+        "dimDesktop": true,
+        "radiusRatio": 1,
+        "showScreenCorners": true
+    },
+    "location": {
+        "name": "Athens",
+        "reverseDayMonth": true,
+        "showDateWithClock": false,
+        "use12HourClock": false,
+        "useFahrenheit": false
+    },
+    "monitorsScaling": null,
+    "network": {
+        "bluetoothEnabled": true,
+        "wifiEnabled": true
+    },
+    "notifications": {
+        "monitors": [
+            "LVDS-1"
+        ]
+    },
+    "screenRecorder": {
+        "audioCodec": "opus",
+        "audioSource": "default_output",
+        "colorRange": "limited",
+        "directory": "~/Videos",
+        "frameRate": 60,
+        "quality": "very_high",
+        "showCursor": true,
+        "videoCodec": "h264",
+        "videoSource": "portal"
+    },
+    "ui": {
+        "fontBillboard": "Inter",
+        "fontDefault": "Rubik",
+        "fontFamily": "Rubik",
+        "fontFixed": "DejaVu Sans Mono",
+        "idleInhibitorEnabled": false
+    },
+    "wallpaper": {
+        "current": "",
+        "directory": "/usr/share/wallpapers",
+        "isRandom": false,
+        "randomInterval": 300,
+        "swww": {
+            "enabled": false,
+            "resizeMethod": "crop",
+            "transitionDuration": 1.1,
+            "transitionFps": 60,
+            "transitionType": "random"
+        }
+    }
+}
